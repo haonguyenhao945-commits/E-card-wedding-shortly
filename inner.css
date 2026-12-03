@@ -34,7 +34,7 @@
                           mask: url("assets/inner/hero-mark.svg") 27.637px 10px / 200.726px 116.031px no-repeat; }
 
 /* ------------------------------------------------------- Frame 78: tên + lịch lễ */
-.info { position: relative; margin-top: 24px; width: 358px; display: flex; flex-direction: column; align-items: center; gap: 40px; } /* Figma: 60 — rút lại vì thêm dòng gợi ý, để hai nút vẫn nằm trong màn hình đầu */
+.info { position: relative; margin-top: 43px; width: 358px; display: flex; flex-direction: column; align-items: center; gap: 40px; } /* Figma: 60 — rút lại vì thêm dòng gợi ý, để hai nút vẫn nằm trong màn hình đầu */
 .couple { width: 100%; display: flex; flex-direction: column; align-items: center; gap: 16px; }
 .person { display: flex; flex-direction: column; align-items: center; gap: 12px; }
 .role { font-size: 14px; font-weight: 500; line-height: 20px; text-align: center; }
@@ -65,7 +65,7 @@
 .cd-cell span { width: 100%; font-size: 12px; font-weight: 400; color: #a4a183; }
 .cd-colon { font-size: 24px; font-weight: 700; color: #a4a183; white-space: nowrap; }
 
-.end-seal { position: relative; margin-top: -61px; flex: none; width: 122px; height: 122px; object-fit: cover; filter: drop-shadow(0 4px 8px rgba(37, 39, 25, .32)); }
+.end-seal { position: absolute; left: 134px; top: 1110px; z-index: 4; flex: none; width: 122px; height: 122px; object-fit: cover; filter: drop-shadow(0 4px 8px rgba(37, 39, 25, .32)); }
 
 /* ==========================================================================
    Hiện dần theo cuộn: IntersectionObserver (app.js) thêm .is-in khi khối cuộn tới
@@ -121,14 +121,14 @@
 .pattern-top { position: absolute; left: 0; top: 0; z-index: 3; width: 390px; height: 40px; background: url("assets/Pattern%20footer.svg") center top / 390px 100px no-repeat; }
 
 /* Cuối trang (Figma 279:547): Frame 78 kết thúc ở y≈1963, tail cao 1256 tới hết dải hoạ tiết (y=3219) */
-.tail { position: relative; width: 390px; height: 1256px; margin-top: -2px; }
-.tail__watermark { position: absolute; left: -89px; top: 12px; width: 543.6px; height: 508.9px; mix-blend-mode: multiply; pointer-events: none; }
-.tail__photo { position: absolute; left: 0; top: 572px; width: 391px; height: 587px; overflow: hidden; background: var(--page); isolation: isolate; }
+.tail { position: relative; width: 390px; height: 1271px; margin-top: -2px; }
+.tail__watermark { position: absolute; left: -89px; top: -17px; width: 543.6px; height: 508.9px; mix-blend-mode: multiply; pointer-events: none; }
+.tail__photo { position: absolute; left: 0; top: 587px; width: 391px; height: 587px; overflow: hidden; background: var(--page); isolation: isolate; }
 .tail__photo img { position: absolute; inset: 0; width: 391px; height: 587px; max-width: none; object-fit: cover; object-position: bottom; mix-blend-mode: luminosity; }
 .tail__fade { position: absolute; left: 0; top: 0; width: 390px; height: 163px;
               background: linear-gradient(to bottom, #fcfaea 4.417%, rgba(252, 250, 234, .74) 50%, rgba(252, 250, 234, 0) 100%); }
-.page .end-note { position: absolute; left: 16px; top: 476px; width: 358px; font-size: 14px; font-weight: 400; line-height: 20px; text-align: center; z-index: 1; }
-.page .thanks { position: absolute; left: 16px; top: 596px; width: 358px; font-size: 14px; font-weight: 500; line-height: 20px; text-align: center; z-index: 1; }
+.page .end-note { position: absolute; left: 16px; top: 447px; width: 358px; font-size: 14px; font-weight: 400; line-height: 20px; text-align: center; z-index: 1; }
+.page .thanks { position: absolute; left: 16px; top: 567px; width: 358px; font-size: 14px; font-weight: 500; line-height: 20px; text-align: center; z-index: 1; }
 
 /* Dấu sáp cuối trang bấm được: đóng thiệp, quay về phong bì chưa mở */
 .end-seal[data-close-envelope] { cursor: pointer; }
