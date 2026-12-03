@@ -122,7 +122,7 @@
 
 /* Cuối trang (Figma 279:547): Frame 78 kết thúc ở y≈1963, tail cao 1256 tới hết dải hoạ tiết (y=3219) */
 .tail { position: relative; width: 390px; height: 1256px; margin-top: -2px; }
-.tail__watermark { position: absolute; left: -89px; top: 82px; width: 543.6px; height: 508.9px; mix-blend-mode: multiply; pointer-events: none; }
+.tail__watermark { position: absolute; left: -89px; top: 32px; width: 543.6px; height: 508.9px; mix-blend-mode: multiply; pointer-events: none; }
 .tail__photo { position: absolute; left: 0; top: 572px; width: 391px; height: 587px; overflow: hidden; background: var(--page); isolation: isolate; }
 .tail__photo img { position: absolute; inset: 0; width: 391px; height: 587px; max-width: none; object-fit: cover; object-position: bottom; mix-blend-mode: luminosity; }
 .tail__fade { position: absolute; left: 0; top: 0; width: 390px; height: 163px;
