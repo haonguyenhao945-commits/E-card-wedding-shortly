@@ -58,7 +58,7 @@
       cdAria: 'Countdown to the wedding day',
       days: 'Days', hours: 'Hours', minutes: 'Minutes', seconds: 'Seconds',
       newsLead: 'We joyfully share our wedding news with family, friends and loved ones.',
-      dateBride: 'VU QUY | 19.12.2026', placeBride: '(Bảo Lộc)', dateGroom: 'WEDDING | 20.12.2026', placeGroom: '(Củ Chi)',
+      dateBride: "BRIDE'S WEDDING | 19.12.2026", placeBride: '(Bảo Lộc)', dateGroom: "GROOM'S WEDDING | 20.12.2026", placeGroom: '(Củ Chi)',
       newsThanks: 'We sincerely thank you for your love, care and blessings. Thank you for sharing our joy on this memorable milestone.',
       signoff: 'With love & gratitude.',
       closeAria: 'Close the invitation',
