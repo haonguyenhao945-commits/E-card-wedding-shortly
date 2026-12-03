@@ -46,7 +46,7 @@
 /* Lời báo tin + hai ngày lễ (Figma 125:6260) */
 .news__lead { width: 292px; font-size: 16px; font-weight: 500; line-height: 20px; text-align: center; }
 .news__dates { display: flex; flex-direction: column; align-items: center; gap: 16px; }
-.news__date { width: 292px; font-size: 16px; font-weight: 500; line-height: normal; text-align: center; }
+.news__date { width: 358px; white-space: nowrap; font-size: 16px; font-weight: 500; line-height: normal; text-align: center; }
 .news__date b { font-weight: 700; }
 
 /* ------------------------------------------------------------- Count down */
