@@ -37,14 +37,14 @@
 .info { position: relative; margin-top: 24px; width: 358px; display: flex; flex-direction: column; align-items: center; gap: 40px; } /* Figma: 60 — rút lại vì thêm dòng gợi ý, để hai nút vẫn nằm trong màn hình đầu */
 .couple { width: 100%; display: flex; flex-direction: column; align-items: center; gap: 16px; }
 .person { display: flex; flex-direction: column; align-items: center; gap: 12px; }
-.role { font-size: 16px; font-weight: 500; line-height: 20px; text-align: center; }
+.role { font-size: 14px; font-weight: 500; line-height: 20px; text-align: center; }
 .amp-row { display: flex; align-items: center; justify-content: center; gap: 24px; }
 .pig { width: 48px; height: 48px; object-fit: cover; object-position: bottom; }
 .pig--flip { transform: scaleX(-1); }
 .amp { font-family: 'Great Vibes', cursive; font-size: 37.798px; line-height: normal; white-space: nowrap; }
 
 /* Lời báo tin + hai ngày lễ (Figma 125:6260) */
-.news__lead { width: 292px; font-size: 16px; font-weight: 500; line-height: 20px; text-align: center; }
+.news__lead { width: 291.753px; font-size: 14px; font-weight: 400; line-height: 20px; text-align: center; }
 .news__dates { display: flex; flex-direction: column; align-items: center; gap: 16px; }
 .news__date { width: 358px; white-space: nowrap; font-size: 16px; font-weight: 500; line-height: normal; text-align: center; }
 .news__date b { font-weight: 700; }
