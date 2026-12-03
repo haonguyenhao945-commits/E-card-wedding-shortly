@@ -17,33 +17,40 @@
 .letter::-webkit-scrollbar { display: none; }
 .letter:focus-visible { outline: none; }
 
-.page { position: relative; width: 390px; padding-bottom: 124px; overflow: hidden; display: flex; flex-direction: column; align-items: center; color: #430815; font-family: 'Inter', system-ui, sans-serif; }
+.page { position: relative; width: 390px; padding-bottom: 122px; overflow: hidden; display: flex; flex-direction: column; align-items: center; color: #430815; font-family: 'Inter', system-ui, sans-serif; }
 .page p { margin: 0; }
 .page img { display: block; max-width: none; user-select: none; -webkit-user-drag: none; }
 
 /* ------------------------------------------------------------------ Hero */
-/* Một ảnh PNG trong suốt (780×1028) thay cho toàn bộ hero ghép nhiều lớp trước đây */
-.hero { position: absolute; left: 0; top: 0; width: 390px; height: 514px; }
+/* Hero (Figma 279:102 · 390×654): ảnh đen trắng pha màu luminosity lên nền trang, lớp mờ dần vào nền, monogram DH + ngày tô hồng bằng mask.
+   Nền trang đặt ngay trên .hero để chế độ pha màu vẫn hoạt động khi khối đang chạy hiệu ứng hiện dần. */
+.hero { position: absolute; left: 0; top: 0; width: 390px; height: 654px; overflow: hidden; background: var(--page); isolation: isolate; }
+.hero__photo { position: absolute; left: -190px; top: 0; width: 770px; height: 514px; object-fit: cover; mix-blend-mode: luminosity; }
+.hero__fade { position: absolute; left: 0; top: 319px; width: 390px; height: 195px;
+              background: linear-gradient(to top, #fcfaea 0%, rgba(252, 250, 234, .74) 37.37%, rgba(252, 250, 234, 0) 100%); }
+.hero__mark { position: absolute; left: 94px; top: 486px; width: 202px; height: 116.03px; }
+.hero__mark img { position: absolute; left: -27px; top: -10px; width: 244px; height: 137px; max-width: none;
+                  -webkit-mask: url("assets/inner/hero-mark.svg") 27.637px 10px / 200.726px 116.031px no-repeat;
+                          mask: url("assets/inner/hero-mark.svg") 27.637px 10px / 200.726px 116.031px no-repeat; }
 
 /* ------------------------------------------------------- Frame 78: tên + lịch lễ */
-.info { position: relative; margin-top: 501px; width: 358px; display: flex; flex-direction: column; align-items: center; gap: 40px; } /* Figma: 60 — rút lại vì thêm dòng gợi ý, để hai nút vẫn nằm trong màn hình đầu */
-.couple { width: 100%; display: flex; flex-direction: column; align-items: center; gap: 10.309px; }
-.person { display: flex; flex-direction: column; align-items: center; gap: 5.154px; }
-.role { font-size: 14px; font-weight: 500; line-height: normal; text-align: center; }
+.info { position: relative; margin-top: 654px; width: 358px; display: flex; flex-direction: column; align-items: center; gap: 40px; } /* Figma: 60 — rút lại vì thêm dòng gợi ý, để hai nút vẫn nằm trong màn hình đầu */
+.couple { width: 100%; display: flex; flex-direction: column; align-items: center; gap: 16px; }
+.person { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.role { font-size: 16px; font-weight: 500; line-height: 20px; text-align: center; }
 .amp-row { display: flex; align-items: center; justify-content: center; gap: 24px; }
 .pig { width: 48px; height: 48px; object-fit: cover; object-position: bottom; }
 .pig--flip { transform: scaleX(-1); }
 .amp { font-family: 'Great Vibes', cursive; font-size: 37.798px; line-height: normal; white-space: nowrap; }
 
-/* Tin vui hôn lễ (Figma 125:6259): tiêu đề trên cặp tên; dưới tên là lời báo tin + hai ngày lễ */
-.news__title { font-size: 14px; font-weight: 700; line-height: normal; text-align: center; }
-.news__lead { width: 340px; font-size: 14px; font-weight: 400; line-height: normal; text-align: center; }
-.news__dates { display: flex; flex-direction: column; align-items: center; gap: 7px; }
-.news__date { font-size: 14px; font-weight: 400; line-height: normal; text-align: center; white-space: nowrap; }
+/* Lời báo tin + hai ngày lễ (Figma 125:6260) */
+.news__lead { width: 292px; font-size: 16px; font-weight: 500; line-height: 20px; text-align: center; }
+.news__dates { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+.news__date { width: 292px; font-size: 18px; font-weight: 500; line-height: normal; text-align: center; }
 .news__date b { font-weight: 700; }
 
 /* ------------------------------------------------------------- Count down */
-.countdown { position: relative; align-self: stretch; margin-top: 42px; height: 822px; padding: 8px; background: #530818; }
+.countdown { position: relative; align-self: stretch; margin-top: 41px; height: 822px; padding: 8px; background: #530818; }
 .cd-photos { display: flex; flex-direction: column; gap: 4px; width: 374px; }
 /* ba ô 374×266, bo 16px, nền đỏ #530818 (Figma 213:102). Ô giữa: ảnh 9359 pha màu screen bên dưới, ảnh chính phủ lên trên */
 .cd-photo { position: relative; height: 266px; border-radius: 16px; overflow: hidden; background: #530818; isolation: isolate; }
@@ -59,7 +66,7 @@
 .cd-colon { font-size: 24px; font-weight: 700; color: #a4a183; white-space: nowrap; }
 
 .end-seal { position: relative; margin-top: -61px; flex: none; width: 122px; height: 122px; object-fit: cover; filter: drop-shadow(0 4px 8px rgba(37, 39, 25, .32)); }
-.page .end-date { margin-top: 5px; width: 202px; height: 50px; font-family: 'Great Vibes', cursive; font-size: 40px; line-height: normal; text-align: center; white-space: nowrap; }
+.page .end-date { margin-top: 8px; width: 202px; height: 50px; font-family: 'Great Vibes', cursive; font-size: 40px; line-height: normal; text-align: center; white-space: nowrap; }
 
 /* ==========================================================================
    Hiện dần theo cuộn: IntersectionObserver (app.js) thêm .is-in khi khối cuộn tới
@@ -93,6 +100,8 @@
 
 /* Chữ: JS tách thành từng dòng (.ln), mỗi dòng đẩy từ dưới lên trong khung cắt; các dòng cùng hàng hiện cùng lúc, hàng sau nối tiếp */
 .ln { display: block; overflow: hidden; padding: .16em 0; margin: -.16em 0; }
+/* Khối chữ đã tách dòng xếp theo cột flex để margin âm của các .ln không gộp lại, giữ đúng chiều cao theo line-height */
+.split:has(> .ln) { display: flex; flex-direction: column; }
 .ln-in { display: block; translate: 0 118%; opacity: 0;
   transition: translate 1s var(--push-ease) calc(var(--rd, 0s) + var(--ld, 0s)), opacity .5s ease calc(var(--rd, 0s) + var(--ld, 0s)); }
 .split.is-in .ln-in, .rv-group.is-in .ln-in { translate: 0 0; opacity: 1; }
@@ -106,8 +115,8 @@
 }
 
 /* Lời cảm ơn + dải hoạ tiết cuối trang (Frame 85) */
-.page .end-note { margin-top: 8px; width: 346px; font-size: 14px; font-weight: 400; line-height: 21px; text-align: center; }
-.page .thanks { margin-top: 37px; width: 291.8px; font-size: 14px; font-weight: 600; line-height: normal; text-align: center; }
+.page .end-note { margin-top: 8px; width: 358px; font-size: 14px; font-weight: 400; line-height: 20px; text-align: center; }
+.page .thanks { margin-top: 40px; width: 358px; font-size: 14px; font-weight: 500; line-height: 20px; text-align: center; }
 /* Dải hoạ tiết nằm sát đáy trang: trang kết thúc ngay ở mép dưới của nó, không còn khoảng trắng */
 .pattern-footer { position: absolute; left: 0; bottom: 0; width: 390px; height: 100px; background: url("assets/Pattern%20footer.svg") center bottom / 390px 100px no-repeat; }
 

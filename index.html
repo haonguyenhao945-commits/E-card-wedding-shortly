@@ -27,13 +27,15 @@
       <section class="letter" id="letter" aria-hidden="true">
         <div class="page">
 
-          <!-- ===== Hero: ảnh phong bì mở + thiệp + hoa (780×1028 = 2x của 390×514) ===== -->
-          <img class="hero rv rv--hero" src="assets/Herobanner.png" alt="Thiệp mời đám cưới Duy &amp; Hảo" data-i18n-alt="heroAlt" width="390" height="514" fetchpriority="high" draggable="false">
+          <!-- ===== Hero (Figma 279:102 · 390×654): ảnh đen trắng pha màu luminosity + lớp mờ dần vào nền + monogram DH & ngày màu hồng ===== -->
+          <div class="hero rv rv--hero" role="img" aria-label="Thiệp mời đám cưới Duy &amp; Hảo" data-i18n-aria="heroAlt">
+            <img class="hero__photo" src="assets/inner/hero-photo.webp" alt="" width="770" height="514" fetchpriority="high" draggable="false">
+            <div class="hero__fade" aria-hidden="true"></div>
+            <div class="hero__mark" aria-hidden="true"><img src="assets/inner/hero-mark-fill.webp" alt="" width="244" height="137" draggable="false"></div>
+          </div>
 
-          <!-- ===== Frame 78: tên + lời báo tin (Nhà gái / Nhà trai) ===== -->
+          <!-- ===== Frame 78: tên + lời báo tin + hai ngày lễ ===== -->
           <div class="info">
-            <p class="news__title split" data-i18n="newsTitle">TRÂN TRỌNG BÁO TIN VUI</p>
-
             <div class="couple">
               <div class="person">
                 <p class="role split" data-i18n="groom">Quý Nam</p>
@@ -50,7 +52,7 @@
               </div>
             </div>
 
-            <p class="news__lead split" data-i18n="newsLead">Trân trọng thông báo tin vui hôn lễ<br>đến gia đình, bạn bè và những người thân yêu.</p>
+            <p class="news__lead split" data-i18n="newsLead">Trân trọng báo tin vui đến gia đình, bạn bè và những người thân yêu.</p>
 
             <div class="news__dates rv-stagger">
               <p class="news__date"><b data-i18n="dateBride">VU QUY | 19.12.2026</b> <span data-i18n="placeBride">(Bảo Lộc)</span></p>
